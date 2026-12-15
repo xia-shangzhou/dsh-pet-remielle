@@ -1,0 +1,9 @@
+# 小蕾米桌宠 bundle 补丁层。
+#
+# profile 的组合顺序是：各 bundle 的补丁 → profile 自己的 cordis.patch.yml → --patch 覆盖。
+# 这里只插入一行插件条目，行名由 Loader 从 profile 的 node_modules 解析（本地路径安装后即为本包）。
+# 禁用/卸载时，插件管理器只会改这一行的 disabled 或把它移出 bundle 列表，不会动其他行。
+
+- insert:
+    - id: pet-remielle
+      name: 'dsh-pet-remielle'

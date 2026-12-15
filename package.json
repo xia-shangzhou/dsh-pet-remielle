@@ -1,0 +1,30 @@
+{
+  "name": "dsh-pet-remielle",
+  "version": "0.1.0",
+  "private": true,
+  "description": "小蕾米桌宠（remielle-codex-pet 移植）：DSH Web GUI 右下角的浮层桌宠",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
